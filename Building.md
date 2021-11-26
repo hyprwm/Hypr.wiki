@@ -16,8 +16,7 @@ Now, you can either build it in the CLI or use an IDE (I recommend VS Code)
 ```
 git clone https://github.com/vaxerski/Hypr
 cd Hypr
-mkdir build && cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Release -H./ -B./build -G Ninja
-cmake --build ./build --config Release --target all -j 10
+make clear && make release
 ```
 
 Hypr should now be built to ./build/Hypr.
