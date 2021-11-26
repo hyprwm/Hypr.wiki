@@ -4,6 +4,7 @@ For contributing rules & guidelines, see CONTRIBUTING.md
 
 # Debugging with VS Code (Recommended)
 Install Xephyr.
+
 _Arch_
 ```
 sudo pacman -S Xephyr
