@@ -5,7 +5,7 @@ first of all, make sure you have all the required packages installed.
 _Arch_
 
 ```
-sudo pacman -S cairo gdb gcc cmake libxcb xcb-proto xcb-util gtk gdk
+sudo pacman -S cairo gdb gcc cmake libxcb xcb-proto xcb-util gtk4
 ```
 
 _(If this list is incomplete please report it to me!)_
