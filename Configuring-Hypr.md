@@ -1,0 +1,107 @@
+# Configuring Hypr
+
+The configuration file is stored in `~/.config/hypr/hypr.conf`
+
+The WM will NOT create one for you, and instead load default settings. You need to create it yourself.
+
+# General WM Options
+`gaps_in=int` - Gaps between windows
+
+`border_size=int` - Border size
+
+`gaps_out=int` - Gaps between monitor edges and windows
+
+`max_fps=int` Max fps for updates of config, animations and the bar. (Recommended: 30-60)
+<br/>
+
+`col.active_border=hex` - Color of the active window border
+
+`col.inactive_border=hex` - Color of the inactive window border
+<br/>
+
+`status_command=string` - Deprecated
+<br/>
+
+`anim.enabled=int` - Enable window animations (0/1)
+
+`anim.speed=float` - Animation speed (default: 8)
+<br/>
+
+# Bar
+start the bar section with `Bar {` and end with `}` _both in separate lines!_<br/>
+
+`enabled=int` - Enable the bar (0/1)
+
+`height=int` - Pixel height of the bar
+
+`monitor=int` - Monitor to place the bar on (0 = default)
+<br/>
+
+`col.bg=hex` - Color of the bar's background
+
+`col.high=hex` - Default high color for the bar (used in e.g. the workspaces widget)
+<br/>
+
+## Modules
+Modules are created with the `module=` keyword. Some examples to show you how they work:
+
+```
+module=right,0xffffffff,0xff00ff33,1000,$date +%a,\ %b\ %Y\ \ %I:%M\ %p$
+
+module=left,0xffffffff,0xff400080,1000,%RAM%
+
+module=center,0xffffffff,0xff400080,1000,%WINNAME%
+```
+<br/>
+
+Basically,
+
+```
+module=ALIGN,COLORTEXT,COLORBG,REFRESHMS,CONTENT
+```
+<br/>
+
+Content can have 2 types of tokens: %PERCENTTOKENS% and $COMMANDTOKENS$
+
+PercentTokens are given by Hypr and an invalid one will throw an error.
+
+CommandTokens are basically commands that Hypr will execute and return the output of.
+
+### Percent Tokens list
+```
+RAM, CPU, WINNAME
+```
+
+### Special modules
+
+There is one special module which is a separator. It's created like this:
+
+`module=sep,left,100`
+
+Where you put sep, then the alignment, and the pixel width of it.
+
+
+# Binds
+Binds are done fairly simply. The syntax for creating a bind is as follows:
+```
+bind=MOD,KEY,DISPATCHER,COMMAND
+```
+
+You can find example binds in the examples/hypr.conf config file.
+
+### Mod list
+```
+SHIFT   SUPER   SUPERSHIFT/SHIFTSUPER   SUPERCTRL/CTRLSUPER   CTRL   CTRLSHIFT/SHIFTCTRL
+```
+
+### Dispatcher list
+```
+exec - executes a shell command - COMMAND: command to execute
+killactive - kills the focused window - No params
+fullscreen - fullscreens the focused window - No params
+movewindow - moves the focused window - COMMAND: l/r/u/d (left/right/up/down)
+movetoworkspace - moves the focused window to a workspace - COMMAND: number (workspace ID)
+workspace - switches your view to a workspace - COMMAND: number (workspace ID)
+togglefloating - toggles the focused window's floating state - No params
+```
+
