@@ -76,9 +76,9 @@ RAM, CPU, WINNAME
 
 There is one special module which is a separator. It's created like this:
 
-`module=sep,left,100`
+`module=pad,left,100`
 
-Where you put sep, then the alignment, and the pixel width of it.
+Where you put pad, then the alignment, and the pixel width of it.
 
 
 # Binds
