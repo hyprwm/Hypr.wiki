@@ -4,6 +4,8 @@ The configuration file is stored in `~/.config/hypr/hypr.conf`
 
 The WM will NOT create one for you, and instead load default settings. You need to create it yourself.
 
+Please note that moving/resizing floating windows is done by holding the super key and using mouse1/mouse2. There is no config for that yet.
+
 # General WM Options
 `gaps_in=int` - Gaps between windows
 
