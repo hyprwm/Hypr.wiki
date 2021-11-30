@@ -37,6 +37,8 @@ start the bar section with `Bar {` and end with `}` _both in separate lines!_<br
 `height=int` - Pixel height of the bar
 
 `monitor=int` - Monitor to place the bar on (0 = default)
+
+`mod_pad_in=int` - The padding (in px) between the modules edge and text edge
 <br/>
 
 `col.bg=hex` - Color of the bar's background
@@ -44,24 +46,31 @@ start the bar section with `Bar {` and end with `}` _both in separate lines!_<br
 `col.high=hex` - Default high color for the bar (used in e.g. the workspaces widget)
 <br/>
 
+`font.main=str` - The main font to use (for the text)
+
+`font.secondary=str` - The font for the icons to use
+<br/>
+
 ## Modules
 Modules are created with the `module=` keyword. Some examples to show you how they work:
 
 ```
-module=right,0xffffffff,0xff00ff33,1000,$date +%a,\ %b\ %Y\ \ %I:%M\ %p$
+module=right,X,0xffffffff,0xff00ff33,1000,$date +%a,\ %b\ %Y\ \ %I:%M\ %p$
 
-module=left,0xffffffff,0xff400080,1000,%RAM%
+module=left,,0xffffffff,0xff400080,1000,%RAM%
 
-module=center,0xffffffff,0xff400080,1000,%WINNAME%
+module=center,,0xffffffff,0xff400080,1000,%WINNAME%
 ```
 <br/>
 
 Basically,
 
 ```
-module=ALIGN,COLORTEXT,COLORBG,REFRESHMS,CONTENT
+module=ALIGN,ICON,COLORTEXT,COLORBG,REFRESHMS,CONTENT
 ```
 <br/>
+
+For icons, I recommend using the Nerd fonts (e.g. Iosevka Nerd) and unicode. (see [here](https://www.nerdfonts.com) for a cheat sheet)
 
 Content can have 2 types of tokens: %PERCENTTOKENS% and $COMMANDTOKENS$
 
