@@ -80,8 +80,17 @@ CommandTokens are basically commands that Hypr will execute and return the outpu
 
 ### Percent Tokens list
 ```
-RAM, CPU, WINNAME
+RAM, CPU, WINNAME, WINCLASS
 ```
+
+RAM - RAM usage (using/total)
+
+CPU - CPU usage (percent)
+
+WINNAME - Current window's title (e.g. github.com - where the world writes code - Firefox Nightly)
+
+WINCLASS - Current window's class, aka. short title (e.g. Firefox)
+
 
 ### Special modules
 
