@@ -39,6 +39,13 @@ sudo cp ./example/hypr.desktop /usr/share/xsessions
 ## VS Code
 Install the CMake and C/C++ Extensions packages from the VS Code Extension Marketplace
 
+*If the C/C++ extension is missing (You are using a De-Microsoft'ed version of VS Code)*
+
+You can either own it, and go about without a linter and intellisense, or follow these steps:
+
+* Download the VSIX from [The VS Marketplace Page](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
+* Go to VS Code -> Extensions Tab -> ... (top left) -> Install from VSIX and select the downloaded file
+
 Restart VS Code and open Hypr as a folder.
 Set your preferred configuration on the bottom panel and hit build.
 
