@@ -134,6 +134,7 @@ togglefloating - toggles the focused window's floating state - No params
 There are two keywords for executing stuff, `exec` and `exec-once`. They look like this:
 
 `exec=xterm`
+
 `exec-once=firefox https://duckduckgo.com`
 
 `exec` - executes a command every time the WM is reloaded. (on start and on config change)
