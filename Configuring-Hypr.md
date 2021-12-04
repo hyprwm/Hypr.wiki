@@ -2,7 +2,9 @@
 
 The configuration file is stored in `~/.config/hypr/hypr.conf`
 
-The WM will NOT create one for you, and instead load default settings. (!WITHOUT keybinds!) You need to create it yourself.
+The WM does *not* create a config itself (why? because it's constantly evolving), so you need to paste it youself. Otherwise, it won't be fun without keybinds!
+
+Get the example config from `/example/hypr.conf` and paste it into `~/.config/hypr/hypr.conf`. You're done! Now you can edit it using the guidelines below.
 
 Please note that moving/resizing floating windows is done by holding the super key and using mouse1/mouse2. There is no config for that yet.
 
