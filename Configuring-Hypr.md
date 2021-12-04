@@ -129,3 +129,13 @@ workspace - switches your view to a workspace - COMMAND: number (workspace ID)
 togglefloating - toggles the focused window's floating state - No params
 ```
 
+# Autoexec
+
+There are two keywords for executing stuff, `exec` and `exec-once`. They look like this:
+
+`exec=xterm`
+`exec-once=firefox https://duckduckgo.com`
+
+`exec` - executes a command every time the WM is reloaded. (on start and on config change)
+
+`exec-once` - executes a command ONLY on WM startup.
