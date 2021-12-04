@@ -2,7 +2,7 @@
 
 The configuration file is stored in `~/.config/hypr/hypr.conf`
 
-The WM will NOT create one for you, and instead load default settings. You need to create it yourself.
+The WM will NOT create one for you, and instead load default settings. (!WITHOUT keybinds!) You need to create it yourself.
 
 Please note that moving/resizing floating windows is done by holding the super key and using mouse1/mouse2. There is no config for that yet.
 
@@ -13,7 +13,9 @@ Please note that moving/resizing floating windows is done by holding the super k
 
 `gaps_out=int` - Gaps between monitor edges and windows
 
-`max_fps=int` Max fps for updates of config, animations and the bar. (Recommended: 30-60)
+`max_fps=int` - Max fps for updates of config, animations and the bar. (Recommended: 30-60)
+
+`layout=int` - Layout to use (0 - dwindling, default, 1 - master)
 <br/>
 
 `col.active_border=hex` - Color of the active window border
