@@ -18,6 +18,8 @@ Please note that moving/resizing floating windows is done by holding the super k
 `max_fps=int` - Max fps for updates of config, animations and the bar. (Recommended: 30-60)
 
 `layout=int` - Layout to use (0 - dwindling, default, 1 - master)
+
+`focus_when_hover=int` - (0/1) change focus when your cursor moves to a different window
 <br/>
 
 `col.active_border=hex` - Color of the active window border
@@ -124,6 +126,7 @@ exec - executes a shell command - COMMAND: command to execute
 killactive - kills the focused window - No params
 fullscreen - fullscreens the focused window - No params
 movewindow - moves the focused window - COMMAND: l/r/u/d (left/right/up/down)
+movefocus - moves the focus to the window neighboring - COMMAND: l/r/u/d (left/right/up/down)
 movetoworkspace - moves the focused window to a workspace - COMMAND: number (workspace ID)
 workspace - switches your view to a workspace - COMMAND: number (workspace ID)
 togglefloating - toggles the focused window's floating state - No params
