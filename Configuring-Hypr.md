@@ -121,8 +121,10 @@ You can find example binds in the examples/hypr.conf config file.
 
 ### Mod list
 ```
-SHIFT   SUPER   SUPERSHIFT/SHIFTSUPER   SUPERCTRL/CTRLSUPER   CTRL   CTRLSHIFT/SHIFTCTRL
+SHIFT   SUPER/MOD4   CTRL   ALT/MOD1
 ```
+
+You can mix them, eg.: `SHIFTSUPER` or `CTRLALTSUPER`
 
 ### Dispatcher list
 ```
