@@ -101,6 +101,11 @@ WINNAME - Current window's title (e.g. github.com - where the world writes code 
 
 WINCLASS - Current window's class, aka. short title (e.g. Firefox)
 
+### Special contents
+
+content of `workspaces` will draw a workspaces widget.
+
+content of `tray` will draw a systray widget.
 
 ### Special modules
 
