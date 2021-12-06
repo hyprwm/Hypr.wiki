@@ -36,6 +36,8 @@ and paste the example desktop session into `/usr/share/xsessions`
 sudo cp ./example/hypr.desktop /usr/share/xsessions
 ```
 
+You're done! Head to the [Configuring Page](https://github.com/vaxerski/Hypr/wiki/Configuring-Hypr) to learn how to get started with configuring the window manager.
+
 ## VS Code
 Install the CMake and C/C++ Extensions packages from the VS Code Extension Marketplace
 
@@ -50,6 +52,8 @@ Restart VS Code and open Hypr as a folder.
 Set your preferred configuration on the bottom panel and hit build.
 
 Move the built file into `/usr/bin` like above and add a desktop session.
+
+You're done! As above, head to the [Configuring Page](https://github.com/vaxerski/Hypr/wiki/Configuring-Hypr) to learn how to get started with configuring the window manager.
 
 ### Info
 You will need to copy the Hypr built file every time you make a change for it to apply on your next X startup, but the desktop session does not need to be updated.
