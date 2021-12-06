@@ -30,6 +30,10 @@ Please note that moving/resizing floating windows is done by holding the super k
 `status_command=string` - Deprecated
 <br/>
 
+### Window Animations
+
+Warning: Animations are true and can be laggy and choppy especially with big windows. Test it, and if it doesnt suit you, turn them off. I am working on a cheaper rendering method.
+
 `anim.enabled=int` - Enable window animations (0/1)
 
 `anim.speed=float` - Animation speed (default: 8)
