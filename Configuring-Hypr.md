@@ -32,11 +32,15 @@ Please note that moving/resizing floating windows is done by holding the super k
 
 ### Window Animations
 
-Warning: Animations are true and can be laggy and choppy especially with big windows. Test it, and if it doesnt suit you, turn them off. I am working on a cheaper rendering method.
+Warning: True animations (`anim.cheap=0`) can be very laggy. Use if you have a very powerful PC and don't care about the choppiness.
+
+Cheap animations do not look bad. They are just different, and way way smoother and easier for your PC to handle.
 
 `anim.enabled=int` - Enable window animations (0/1)
 
 `anim.speed=float` - Animation speed (default: 8)
+
+`anim.cheap=int` - Enable cheap animations (0/1) - HIGHLY recommended to set this to 1.
 <br/>
 
 # Bar
