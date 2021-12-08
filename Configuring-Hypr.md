@@ -2,7 +2,9 @@
 
 The configuration file is stored in `~/.config/hypr/hypr.conf`
 
-The WM does *not* create a config itself (why? because it's constantly evolving), so you need to paste it youself. Otherwise, it won't be fun without keybinds!
+The WM does *not* create a config itself (why? because it's constantly evolving), so you need to paste it youself.
+
+A config is _required_. The WM will throw you an error at the top of the screen without one.
 
 Get the example config from `/example/hypr.conf` and paste it into `~/.config/hypr/hypr.conf`. You're done! Now you can edit it using the guidelines below.
 
