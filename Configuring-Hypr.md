@@ -36,11 +36,15 @@ Warning: True animations (`anim.cheap=0`) can be very laggy. Use if you have a v
 
 Cheap animations do not look bad. They are just different, and way way smoother and easier for your PC to handle.
 
-`anim.enabled=int` - Enable window animations (0/1)
+Start the animations section with `Animations {` _in a separate line!_
 
-`anim.speed=float` - Animation speed (default: 8)
+`enabled=int` - Enable window animations (0/1)
 
-`anim.cheap=int` - Enable cheap animations (0/1) - HIGHLY recommended to set this to 1.
+`speed=float` - Animation speed (default: 8)
+
+`cheap=int` - Enable cheap animations (0/1) - HIGHLY recommended to set this to 1.
+
+`borders=int` - Enable border animations (0/1)
 <br/>
 
 # Bar
