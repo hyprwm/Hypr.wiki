@@ -36,7 +36,7 @@ Warning: True animations (`anim.cheap=0`) can be very laggy. Use if you have a v
 
 Cheap animations do not look bad. They are just different, and way way smoother and easier for your PC to handle.
 
-Start the animations section with `Animations {` _in a separate line!_
+Start the animations section with `Animations {` and end with `}` _in separate lines!_
 
 `enabled=int` - Enable window animations (0/1)
 
