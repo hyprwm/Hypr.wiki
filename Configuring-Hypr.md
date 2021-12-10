@@ -8,8 +8,6 @@ A config is _required_. The WM will throw you an error at the top of the screen 
 
 Get the example config from `/example/hypr.conf` and paste it into `~/.config/hypr/hypr.conf`. You're done! Now you can edit it using the guidelines below.
 
-Please note that moving/resizing floating windows is done by holding the super key and using mouse1/mouse2. There is no config for that yet.
-
 # General WM Options
 `gaps_in=int` - Gaps between windows
 
@@ -136,6 +134,14 @@ SHIFT   SUPER/MOD4   CTRL   ALT/MOD1
 ```
 
 You can mix them, eg.: `SHIFTSUPER` or `CTRLALTSUPER`
+
+For moving windows and resizing them,
+
+```
+`main_mod=str`
+```
+
+And then hold the main_mod and left/right mouse button.
 
 ### Dispatcher list
 ```
