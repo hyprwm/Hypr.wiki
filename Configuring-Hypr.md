@@ -138,7 +138,7 @@ You can mix them, eg.: `SHIFTSUPER` or `CTRLALTSUPER`
 For moving windows and resizing them,
 
 ```
-`main_mod=str`
+main_mod=str
 ```
 
 And then hold the main_mod and left/right mouse button.
