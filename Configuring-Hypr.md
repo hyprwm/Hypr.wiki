@@ -170,3 +170,28 @@ There are two keywords for executing stuff, `exec` and `exec-once`. They look li
 `exec` - executes a command every time the WM is reloaded. (on start and on config change)
 
 `exec-once` - executes a command ONLY on WM startup.
+
+# Window Rules
+
+You can set specific window rules, for example:
+
+```
+windowrule=tiling,class:krunner
+```
+
+Basically,
+
+```
+windowrule=RULE,TEST
+```
+
+Where rules implemented are:
+```
+tiling  floating
+```
+
+and tests are structured `PROP:REGEX`, and the implemented props are 
+```
+class  role
+```
+which correspond to the role and class ewmh atoms.
