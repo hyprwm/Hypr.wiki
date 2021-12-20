@@ -187,7 +187,8 @@ windowrule=RULE,TEST
 
 Where rules implemented are:
 ```
-tiling  floating
+tiling - set window to tiling
+floating - set window to floating
 ```
 
 and tests are structured `PROP:REGEX`, and the implemented props are 
@@ -195,3 +196,5 @@ and tests are structured `PROP:REGEX`, and the implemented props are
 class  role
 ```
 which correspond to the role and class ewmh atoms.
+
+Please note that all rules are evaluated as a window is mapped (opened) and will NOT update already existing windows.
