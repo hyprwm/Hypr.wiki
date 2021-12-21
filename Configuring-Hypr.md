@@ -191,6 +191,9 @@ Where rules implemented are:
 ```
 tiling - set window to tiling
 floating - set window to floating
+monitor <int> - set launch monitor id
+size <int> <int> - set launch size (for floating only)
+move <int< <int> - set launch coord (for floating only, on the launch monitor)
 ```
 
 and tests are structured `PROP:REGEX`, and the implemented props are 
