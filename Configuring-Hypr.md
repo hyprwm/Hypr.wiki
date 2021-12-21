@@ -20,6 +20,8 @@ Get the example config from `/example/hypr.conf` and paste it into `~/.config/hy
 `layout=int` - Layout to use (0 - dwindling, default, 1 - master)
 
 `focus_when_hover=int` - (0/1) change focus when your cursor moves to a different window
+
+`intelligent_transients=int` - (0/1) intelligent transients make sure floated children windows are on top of their parents. (recommended 1, very useful and intuitive!)
 <br/>
 
 `col.active_border=hex` - Color of the active window border
