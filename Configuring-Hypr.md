@@ -47,6 +47,8 @@ Start the animations section with `Animations {` and end with `}` _in separate l
 `cheap=int` - Enable cheap animations (0/1) - HIGHLY recommended to set this to 1.
 
 `borders=int` - Enable border animations (0/1)
+
+`workspaces=int` - Enable workspace wipe animations (0/1) - not really recommended, slow and will bug with compositors.
 <br/>
 
 # Bar
