@@ -61,6 +61,8 @@ start the bar section with `Bar {` and end with `}` _both in separate lines!_<br
 `monitor=int` - Monitor to place the bar on (0 = default)
 
 `mod_pad_in=int` - The padding (in px) between the modules edge and text edge
+
+`no_tray_saving=int` - Don't save the tray between reloads (0/1) recommended 1 due to a bug with tray saving that could kill your bar.
 <br/>
 
 `col.bg=hex` - Color of the bar's background
