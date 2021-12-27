@@ -136,6 +136,9 @@ Binds are done fairly simply. The syntax for creating a bind is as follows:
 bind=MOD,KEY,DISPATCHER,COMMAND
 ```
 
+The KEY is the XOrg key name. Check them with the `xmodmap -pk` command or `xev -event keyboard`.
+A-Z, 0-9, RETURN, SPACE, LEFT, RIGHT, UP, DOWN, as the most common keys are guaranteed to work if input like this. Other keys are case-sensitive and **must** be the first result when issuing a command `xmodmap -pk | grep <KEYNAME>`
+
 For moving windows and resizing them,
 
 ```
