@@ -137,6 +137,7 @@ bind=MOD,KEY,DISPATCHER,COMMAND
 ```
 
 The KEY is the XOrg key name. Check them with the `xmodmap -pk` command or `xev -event keyboard`.
+
 A-Z, 0-9, RETURN, SPACE, LEFT, RIGHT, UP, DOWN, as the most common keys are guaranteed to work if input like this. Other keys are case-sensitive and **must** be the first result when issuing a command `xmodmap -pk | grep <KEYNAME>`
 
 For moving windows and resizing them,
@@ -154,7 +155,7 @@ You can find example binds in the examples/hypr.conf config file.
 SHIFT   SUPER/MOD4   CTRL   ALT/MOD1
 ```
 
-You can mix them, eg.: `SHIFTSUPER` or `CTRLALTSUPER`
+You can mix them, eg.: `SHIFTSUPER` or `CTRLALTSUPER`.
 
 ### Dispatcher list
 ```
@@ -167,6 +168,10 @@ movetoworkspace - moves the focused window to a workspace - COMMAND: number (wor
 workspace - switches your view to a workspace - COMMAND: number (workspace ID)
 togglefloating - toggles the focused window's floating state - No params
 ```
+
+There is no dispatcher for reloading Hypr. Hypr is reloaded as soon as you save your config.
+
+There is no dispatcher for quitting Hypr. Use `pkill Hypr` with `exec` to kill the x server.
 
 # Autoexec
 
