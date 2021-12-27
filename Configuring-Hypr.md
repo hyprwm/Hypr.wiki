@@ -171,7 +171,7 @@ togglefloating - toggles the focused window's floating state - No params
 
 There is no dispatcher for reloading Hypr. Hypr is reloaded as soon as you save your config.
 
-There is no dispatcher for quitting Hypr. Use `pkill Hypr` with `exec` to kill the x server.
+There is no dispatcher for quitting Hypr. You can use (for example) `pkill Hypr` with `exec` to kill the x server.
 
 # Autoexec
 
