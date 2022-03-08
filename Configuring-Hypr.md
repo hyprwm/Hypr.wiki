@@ -51,6 +51,12 @@ Start the animations section with `Animations {` and end with `}` _in separate l
 `workspaces=int` - Enable workspace wipe animations (0/1) - not really recommended, slow and will bug with compositors.
 <br/>
 
+### Specific layout options
+
+Start the layout section with `layout {` and end with `}` _in separate lines!_
+
+`no_gaps_when_only=int` - Disables gaps and borders when there is only one window on a monitor (basically, pseudo-fullscreen, but you see the bar.) (0/1)
+
 # Bar
 start the bar section with `Bar {` and end with `}` _both in separate lines!_<br/>
 
