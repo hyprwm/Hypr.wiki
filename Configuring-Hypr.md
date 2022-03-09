@@ -173,11 +173,12 @@ movefocus - moves the focus to the window neighboring - COMMAND: l/r/u/d (left/r
 movetoworkspace - moves the focused window to a workspace - COMMAND: number (workspace ID)
 workspace - switches your view to a workspace - COMMAND: number (workspace ID)
 togglefloating - toggles the focused window's floating state - No params
+splitratio - adjust the split ratio by 0.05 - COMMAND: +/- (add 0.05 / subtract 0.05)
 ```
 
 There is no dispatcher for reloading Hypr. Hypr is reloaded as soon as you save your config.
 
-There is no dispatcher for quitting Hypr. You can use (for example) `pkill Hypr` with `exec` to kill the x server.
+There is no dispatcher for quitting Hypr. You can use (for example) `pkill Hypr` with `exec` to kill the x server the ghetto way.
 
 # Autoexec
 
@@ -211,7 +212,7 @@ tiling - set window to tiling
 floating - set window to floating
 monitor <int> - set launch monitor id
 size <int> <int> - set launch size (for floating only)
-move <int< <int> - set launch coord (for floating only, on the launch monitor)
+move <int> <int> - set launch coord (for floating only, on the launch monitor)
 ```
 
 and tests are structured `PROP:REGEX`, and the implemented props are 
