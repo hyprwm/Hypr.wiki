@@ -1,4 +1,4 @@
-**If you just want to copy a Release, skip to the installing part.**
+**If you just want to copy a Release, skip to the installing part under CLI.**
 
 
 # Building the WM (Recommended method)
