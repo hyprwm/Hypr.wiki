@@ -1,3 +1,6 @@
+**If you just want to copy a Release, skip to the installing part.**
+
+
 # Building the WM (Recommended method)
 
 first of all, make sure you have all the required packages installed.
@@ -25,6 +28,8 @@ make clear && make release
 ```
 
 Hypr should now be built to ./build/Hypr.
+
+### Installing
 
 You should now move it into `/usr/bin` and add a desktop session.
 ```
