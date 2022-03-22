@@ -174,6 +174,7 @@ movetoworkspace - moves the focused window to a workspace - COMMAND: number (wor
 workspace - switches your view to a workspace - COMMAND: number (workspace ID)
 togglefloating - toggles the focused window's floating state - No params
 splitratio - adjust the split ratio by 0.05 - COMMAND: +/- (add 0.05 / subtract 0.05)
+pseudo - toggles the pseudotile status of the current window - No params
 ```
 
 There is no dispatcher for reloading Hypr. Hypr is reloaded as soon as you save your config.
@@ -213,6 +214,7 @@ floating - set window to floating
 monitor <int> - set launch monitor id
 size <int> <int> - set launch size (for floating only)
 move <int> <int> - set launch coord (for floating only, on the launch monitor)
+pseudo - automatically toggle pseudo on launch
 ```
 
 and tests are structured `PROP:REGEX`, and the implemented props are 
@@ -222,3 +224,5 @@ class  role
 which correspond to the role and class ewmh atoms.
 
 Please note that all rules are evaluated as a window is mapped (opened) and will NOT update already existing windows.
+
+If you want a rule to apply to ALL windows, just like in RegEx, you can do `.+` to match all windows. (e.g. `class:.+`)
