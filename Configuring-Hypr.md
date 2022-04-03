@@ -215,6 +215,8 @@ monitor <int> - set launch monitor id
 size <int> <int> - set launch size (for floating only)
 move <int> <int> - set launch coord (for floating only, on the launch monitor)
 pseudo - automatically toggle pseudo on launch
+fullscreen - toggle fullscreen on launch
+workspace <int> - default workspace for window
 ```
 
 and tests are structured `PROP:REGEX`, and the implemented props are 
