@@ -32,6 +32,9 @@ Get the example config from `/example/hypr.conf` and paste it into `~/.config/hy
 `status_command=string` - Deprecated
 <br/>
 
+`scratchpad_mon=int` - Self-explanatory
+<br/>
+
 ### Window Animations
 
 Warning: True animations (`anim.cheap=0`) can be very laggy. Use if you have a very powerful PC and don't care about the choppiness.
@@ -170,11 +173,12 @@ killactive - kills the focused window - No params
 fullscreen - fullscreens the focused window - No params
 movewindow - moves the focused window - COMMAND: l/r/u/d (left/right/up/down)
 movefocus - moves the focus to the window neighboring - COMMAND: l/r/u/d (left/right/up/down)
-movetoworkspace - moves the focused window to a workspace - COMMAND: number (workspace ID)
+movetoworkspace - moves the focused window to a workspace - COMMAND: number (workspace ID) or just scratchpad for scratchpad
 workspace - switches your view to a workspace - COMMAND: number (workspace ID)
 togglefloating - toggles the focused window's floating state - No params
 splitratio - adjust the split ratio by 0.05 - COMMAND: +/- (add 0.05 / subtract 0.05)
 pseudo - toggles the pseudotile status of the current window - No params
+scratchpad - toggle the scratchpad
 ```
 
 There is no dispatcher for reloading Hypr. Hypr is reloaded as soon as you save your config.
