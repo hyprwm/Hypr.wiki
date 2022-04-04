@@ -178,7 +178,9 @@ workspace - switches your view to a workspace - COMMAND: number (workspace ID)
 togglefloating - toggles the focused window's floating state - No params
 splitratio - adjust the split ratio by 0.05 - COMMAND: +/- (add 0.05 / subtract 0.05)
 pseudo - toggles the pseudotile status of the current window - No params
-scratchpad - toggle the scratchpad
+scratchpad - toggle the scratchpad - no params
+nextworkspace - go to the next workspace - no params
+lastworkspace - go to the last workspace - no params
 ```
 
 There is no dispatcher for reloading Hypr. Hypr is reloaded as soon as you save your config.
