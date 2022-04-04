@@ -7,7 +7,7 @@ Install Xephyr.
 
 _Arch_
 ```
-sudo pacman -S Xephyr
+sudo pacman -S xorg-server-xephyr
 ```
 
 open a terminal window and start Xephyr with
