@@ -161,7 +161,7 @@ You can find example binds in the examples/hypr.conf config file.
 
 ### Mod list
 ```
-SHIFT   SUPER/MOD4   CTRL   ALT/MOD1
+SHIFT   SUPER/MOD4   CTRL   ALT/MOD1   MOD2   MOD3   MOD5
 ```
 
 You can mix them, eg.: `SHIFTSUPER` or `CTRLALTSUPER`.
