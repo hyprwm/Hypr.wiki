@@ -181,6 +181,7 @@ pseudo - toggles the pseudotile status of the current window - No params
 scratchpad - toggle the scratchpad - no params
 nextworkspace - go to the next workspace - no params
 lastworkspace - go to the last workspace - no params
+pin - toggle the pinned state of a floating window
 ```
 
 There is no dispatcher for reloading Hypr. Hypr is reloaded as soon as you save your config.
