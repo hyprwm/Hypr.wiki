@@ -23,6 +23,8 @@ Get the example config from `/example/hypr.conf` and paste it into `~/.config/hy
 
 `focus_when_hover=int` - (0/1) change focus when your cursor moves to a different window
 
+`ignore_mod=MOD` - Set an ignored mod (e.g. scroll lock or whatever) to not interfere with your keybinds.
+
 `intelligent_transients=int` - (0/1) intelligent transients make sure floated children windows are on top of their parents. (recommended 1, very useful and intuitive!)
 <br/>
 
@@ -167,6 +169,8 @@ SHIFT   SUPER/MOD4   CTRL   ALT/MOD1   MOD2   MOD3   MOD5
 ```
 
 You can mix them, eg.: `SHIFTSUPER` or `CTRLALTSUPER`.
+
+You can also use masks, e.g. `8` or `128`.
 
 ### Dispatcher list
 ```
