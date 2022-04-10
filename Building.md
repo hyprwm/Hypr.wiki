@@ -29,6 +29,8 @@ make clear && make release
 
 Hypr should now be built to ./build/Hypr.
 
+Hypr uses g++ that should be present in `/bin/g++`. If it isn't, change the line in `CMakeLists.txt` that sets the compiler, but be warned that I will not take responsibility for your compiler of choice being wack/not supporting feature X.
+
 ### Installing
 
 You should now move it into `/usr/bin` and add a desktop session.
