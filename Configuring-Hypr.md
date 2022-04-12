@@ -174,6 +174,8 @@ You can mix them, eg.: `SHIFTSUPER` or `CTRLALTSUPER`.
 
 You can also use masks, e.g. `8` or `128`.
 
+And of course you can leave it empty for no modifier. (e.g. `bind=,A,exec,amongus`)
+
 ### Dispatcher list
 ```
 exec - executes a shell command - COMMAND: command to execute
