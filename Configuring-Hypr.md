@@ -153,7 +153,7 @@ The KEY is the XOrg key name. Check them with the `xmodmap -pk` command or `xev 
 
 A-Z, 0-9, RETURN, SPACE, LEFT, RIGHT, UP, DOWN, as the most common keys are guaranteed to work if input like this. Other keys are case-sensitive and **must** be the first result when issuing a command `xmodmap -pk | grep <KEYNAME>`
 
-You can also use a number that indicates the KEYSYM code that `xev` gives you. Remember that `xev` gives them in HEXADECIMAL and Hypr reads in DECIMAL. (meaning you have to convert base-16 to base-10)
+You can also use a number that indicates the KEYSYM code that `xev` gives you. Remember that `xev` gives them in HEXADECIMAL and Hypr reads in DECIMAL. (meaning you have to convert base-16 to base-10) Also, it has to be >10, because 0-9 are reserved for the keyboard keys with digits.
 
 For moving windows and resizing them,
 
