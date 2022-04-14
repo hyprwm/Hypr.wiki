@@ -69,6 +69,8 @@ start the bar section with `Bar {` and end with `}` _both in separate lines!_<br
 
 `enabled=int` - Enable the bar (0/1)
 
+`force_no_tray=int` - (0/1) Force Hypr not to create a tray (makes other bars' trays work)
+
 `height=int` - Pixel height of the bar
 
 `monitor=int` - Monitor to place the bar on (0 = default)
