@@ -88,6 +88,8 @@ start the bar section with `Bar {` and end with `}` _both in separate lines!_<br
 `font.main=str` - The main font to use (for the text)
 
 `font.secondary=str` - The font for the icons to use
+
+`font.size=float` - Font size. Default is 12.
 <br/>
 
 ## Modules
