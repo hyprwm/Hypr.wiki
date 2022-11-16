@@ -85,6 +85,10 @@ start the bar section with `Bar {` and end with `}` _both in separate lines!_<br
 `col.high=hex` - Default high color for the bar (used in e.g. the workspaces widget)
 <br/>
 
+`col.font_main=hex` - Primary text color (used for e.g. workspaces)
+
+`col.font_secondary=hex` - Secondary text color
+
 `font.main=str` - The main font to use (for the text)
 
 `font.secondary=str` - The font for the icons to use
