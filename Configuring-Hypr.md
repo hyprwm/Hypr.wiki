@@ -49,7 +49,9 @@ Start the animations section with `Animations {` and end with `}` _in separate l
 
 `enabled=int` - Enable window animations (0/1)
 
-`speed=float` - Animation speed (default: 8)
+`speed=float` - Animation speed for workspaces (default: 8)
+
+`window_resize_speed=float` - Animation speed for windows (default: 8)
 
 `cheap=int` - Enable cheap animations (0/1) - HIGHLY recommended to set this to 1.
 
@@ -192,9 +194,10 @@ fullscreen - fullscreens the focused window - No params
 movewindow - moves the focused window - COMMAND: l/r/u/d (left/right/up/down)
 movefocus - moves the focus to the window neighboring - COMMAND: l/r/u/d (left/right/up/down)
 movetoworkspace - moves the focused window to a workspace - COMMAND: number (workspace ID) or just scratchpad for scratchpad
+movetoworkspace - moves the focused window to next/last workspace - COMMAND: +/- (move to workspace with ID+1/ID-1)
 workspace - switches your view to a workspace - COMMAND: number (workspace ID)
 togglefloating - toggles the focused window's floating state - No params
-splitratio - adjust the split ratio by 0.05 - COMMAND: +/- (add 0.05 / subtract 0.05)
+splitratio - adjust the split ratio - COMMAND: +/-/float (if +/- is used, split ratio will be changed by +0.05/-0.05)
 pseudo - toggles the pseudotile status of the current window - No params
 scratchpad - toggle the scratchpad - no params
 nextworkspace - go to the next workspace - no params
