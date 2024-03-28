@@ -209,6 +209,8 @@ There is no dispatcher for reloading Hypr. Hypr is reloaded as soon as you save 
 
 There is no dispatcher for quitting Hypr. You can use (for example) `pkill Hypr` with `exec` to kill the x server the ghetto way.
 
+If this doesn't work (or you are running Xorg in sudo for whatever reason), try `killall Xorg`, or elevated with `echo [PASSWORD] | sudo -S killall Xorg`.
+
 # Autoexec
 
 There are two keywords for executing stuff, `exec` and `exec-once`. They look like this:
